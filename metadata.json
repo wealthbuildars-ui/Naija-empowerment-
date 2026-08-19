@@ -1,0 +1,6 @@
+{
+  "name": "Naija Empower",
+  "description": "Claim your N200,000 Nigeria Empowerment Giveaway. Fill verification details (NIN/BVN) and securely track your payout status.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
